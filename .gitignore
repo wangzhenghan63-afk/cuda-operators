@@ -1,0 +1,7 @@
+*.exe
+*.out
+*.o
+*.exp
+*.lib
+.ipynb_checkpoints/
+.vscode/
